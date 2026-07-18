@@ -1,6 +1,6 @@
 ## Hi there 👋
 - 🔭 I’m currently applying to jobs
-- 🌱 I’m currently learning about CI/CD using GitHub actions
+- 🌱 I’m currently working on an e-com libarary and a website for a band
 - 👯 I’m looking to collaborate on a number of projects
 - 🤔 I’m looking for help with debugger tools
 - 💬 Ask me about modern tech, movies, books...
